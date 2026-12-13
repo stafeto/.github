@@ -20,4 +20,4 @@ The home of the project is **https://stafeto.org**.
 - [relibc](https://github.com/stafeto/relibc): the C library, a fork of Redox's relibc with the stafeto platform.
 - [packages](https://github.com/stafeto/packages): the package index of the series published before stafeto.org.
 
-The project is developed by one person, Sergey Subbotin, with AI coding agents working under review: every change goes through a pull request and a full run of the test suite before it is merged.
+The project is developed by Sergey Subbotin. Every change goes through a pull request and a full run of the test suite before it is merged.
